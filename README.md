@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Simin 👋
 
-<!--
-**nafeesasimin/nafeesasimin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Statistics student  
+📊 Aspiring Data Scientist  
+🐍 Learning Python, SQL and Data Analytics  
 
-Here are some ideas to get you started:
+## About Me
+I am a Statistics student interested in Data Science and using data to solve real-world problems. I enjoy working on data analysis projects and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- Pandas
+- Matplotlib
+- SQL
+- Statistics
+- Data Visualization
+
+## Projects
+
+### 📺 Netflix Data Analysis
+Exploratory Data Analysis of Netflix titles using Python, Pandas and Matplotlib.
+
+🔗 Check out my project: (add your repository link here)
+
+## Currently Learning
+- Data Science
+- Machine Learning fundamentals
+- Advanced SQL
+
+## Connect With Me
+- LinkedIn: Coming soon
