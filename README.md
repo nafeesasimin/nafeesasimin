@@ -28,4 +28,4 @@ Exploratory Data Analysis of Netflix titles using Python, Pandas and Matplotlib.
 - Advanced SQL
 
 ## Connect With Me
-- LinkedIn: Coming soon
+- LinkedIn: https://www.linkedin.com/in/simin-nafeesa-34048a424?trk=contact-info
