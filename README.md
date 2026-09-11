@@ -20,7 +20,7 @@ I am a Statistics student interested in Data Science and using data to solve rea
 ### 📺 Netflix Data Analysis
 Exploratory Data Analysis of Netflix titles using Python, Pandas and Matplotlib.
 
-🔗 Check out my project: (Netflix_Data_Analysis_Project.ipynb)
+🔗 Check out my project: (https://github.com/nafeesasimin/netflix-data-analysis/blob/8af190fe20bb466ec3e6e10ba6aa356ee2b7336e/Netflix_Data_Analysis_Project.ipynb)
 
 ## Currently Learning
 - Data Science
